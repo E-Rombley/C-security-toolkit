@@ -8,6 +8,8 @@
 #include <netinet/ip.h>
 #include <sys/select.h>
 #include "tun.h"
+#include <net/if.h>
+
 
 #define BUFFER_SIZE 2000
 #define PORT 5555
